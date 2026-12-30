@@ -30,3 +30,7 @@ It runs perfectly on a normal Windows PC, hence the download.
 
 - Emulator: [v86](https://github.com/copy/v86) (BSD-2-Clause).
 - Games: Little Fighter 2 (Marti & Starsky Wong) and Reinforced LF2 (Conrad Leung), freeware.
+
+## Licence
+
+The web page and documentation are copyright (c) 2026 Cludes, all rights reserved, and may not be copied or re-hosted without written permission. The games, Windows 95 and v86 belong to their owners. See [LICENSE](LICENSE) for the full terms.
